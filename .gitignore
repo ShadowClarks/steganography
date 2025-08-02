@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+
+# IDE-specific files
+.vscode/
+.idea/
+
+# OS-generated files
+.DS_Store
+
+# Virtual environment directories
+venv/
+env/
+
+# Output folder for embedded images
+# embedded_images/
+
+assets/images
